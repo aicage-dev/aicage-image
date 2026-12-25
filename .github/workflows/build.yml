@@ -332,7 +332,7 @@ jobs:
             --agent "${AGENT}"
 
       - name: Generate and attest SBOM
-        uses: gh-workflow/image-sbom@b034b4f8f9ec0be350da6e24200d499573780147  # v1.0.24
+        uses: gh-workflow/image-sbom@6c85a38d8eb48e91e277da9ec0f371ac4dd4b94a  # v1.0.25
         with:
           image: ${{ env.IMAGE_REF }}@${{ steps.build_image.outputs.digest }}
           registry-username: ${{ github.actor }}
